@@ -1,16 +1,15 @@
-## Hi there 👋
+# Bonjour, je suis Hugo 👋
 
-<!--
-**stack-hugo/stack-hugo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeur web en formation à l'**IFAPME** (alternance), après un parcours en marketing et e-business à l'EPHEC.
+Je cherche un **stage en développement web** près de Louvain-la-Neuve.
 
-Here are some ideas to get you started:
+## 🛠️ Ce que j'utilise
+- **Back-end :** PHP, Symfony, MySQL
+- **Front-end :** HTML, CSS, JavaScript (notions)
+- **Outils :** Git, GitHub, VS Code, MAMP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Mes projets
+- **[Degueldre Sport](https://github.com/stack-hugo/Degueldre-sport)** : application Symfony de réservation de cours de sport (coachs et clients), en cours de développement
+
+## 📫 Me contacter
+hugodegueldre03@gmail.com
